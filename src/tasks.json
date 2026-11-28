@@ -1,0 +1,25 @@
+{
+ "todo": [
+  {
+   "id": "t1",
+   "title": "네이버 글에 사진 5장 넣기",
+   "note": "드라이브에서 받아 [이미지N] 자리에 삽입, 3번은 대표이미지",
+   "link": "https://drive.google.com/drive/folders/1iUsFlGSXNGr-Kfz-5puBknVVgC2JfH1q",
+   "linkLabel": "사진 폴더"
+  },
+  {
+   "id": "t2",
+   "title": "오늘의 블로그 글 초안 확인",
+   "note": "'올려'라고 답하면 게시",
+   "link": "",
+   "linkLabel": ""
+  },
+  {
+   "id": "t3",
+   "title": "SNS 앱 준비",
+   "note": "인스타 연동 · 주제 키워드 정하기",
+   "link": "",
+   "linkLabel": ""
+  }
+ ]
+}
