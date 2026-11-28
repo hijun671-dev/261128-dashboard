@@ -1,0 +1,39 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>할 일 · 프로젝트 대시보드</title>
+<style>
+:root{--bg:#f4f5f7;--c:#fff;--t:#1d2330;--m:#6b7385;--a:#3b5bdb;--g:#2f9e44;--o:#f08c00;--r:#868e96}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font:15px/1.5 -apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+main{max-width:960px;margin:0 auto;padding:20px 14px 60px}h1{font-size:22px;margin:4px 0}.sub{color:var(--m);font-size:13px;margin-bottom:16px}
+h2{font-size:16px;margin:26px 0 10px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.s{background:var(--c);border-radius:12px;padding:12px;text-align:center;box-shadow:0 1px 3px #0001}.s b{display:block;font-size:24px}.s span{font-size:12px;color:var(--m)}
+.card{background:var(--c);border-radius:12px;padding:12px 14px;margin-bottom:8px;box-shadow:0 1px 3px #0001}
+.todo{display:flex;gap:10px;align-items:flex-start}.todo input{width:20px;height:20px;margin-top:2px}.todo.done .tt{text-decoration:line-through;color:var(--m)}
+.note{color:var(--m);font-size:13px}a{color:var(--a)}.row{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.tag{font-size:12px;padding:2px 8px;border-radius:99px;color:#fff;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:8px}
+.bar{height:6px;background:#e9ecef;border-radius:9px;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:var(--a)}
+.tabs button{border:0;background:#e9ecef;border-radius:99px;padding:5px 12px;margin-right:6px;cursor:pointer;font-size:13px}.tabs button.on{background:var(--a);color:#fff}
+@media(max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style></head><body><main>
+<h1>📋 할 일 · 프로젝트 대시보드</h1><div class="sub" id="up"></div>
+<div class="stats" id="stats"></div>
+<h2>🙋 지금 내가 할 일</h2><div id="todo"></div>
+<h2>⚙️ 자동으로 돌아가는 것</h2><div id="auto"></div>
+<h2>📁 프로젝트 현황</h2><div class="tabs" id="tabs"></div><div class="grid" id="proj" style="margin-top:10px"></div>
+</main><script>
+const col={"진행중":"var(--a)","완성":"var(--g)","보류":"var(--o)"};
+fetch("data.json").then(r=>r.json()).then(d=>{
+const $=i=>document.getElementById(i),ls=JSON.parse(localStorage.getItem("done")||"{}");
+$("up").textContent="마지막 갱신 "+d.updated;
+const cnt=s=>d.projects.filter(p=>p.status==s).length;
+const open=()=>d.todo.filter(t=>!ls[t.id]).length;
+function stats(){$("stats").innerHTML=[[open(),"내 할 일"],[cnt("진행중"),"진행중 프로젝트"],[cnt("완성"),"완성"],[cnt("보류"),"보류"]].map(x=>`<div class="s"><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")}
+function todo(){$("todo").innerHTML=d.todo.map(t=>`<label class="card todo ${ls[t.id]?"done":""}"><input type="checkbox" data-i="${t.id}" ${ls[t.id]?"checked":""}><div><div class="tt">${t.title}</div><div class="note">${t.note}${t.link?` · <a href="${t.link}" target="_blank" rel="noopener">${t.linkLabel}</a>`:""}</div></div></label>`).join("");
+document.querySelectorAll("#todo input").forEach(e=>e.onchange=()=>{ls[e.dataset.i]=e.checked;localStorage.setItem("done",JSON.stringify(ls));todo();stats()})}
+$("auto").innerHTML=d.auto.map(a=>`<div class="card row"><div><div>${a.title}</div><div class="note">${a.when}</div></div><span class="tag" style="background:${a.status=="가동"?"var(--g)":"var(--a)"}">${a.status}</span></div>`).join("");
+let f="전체";
+function proj(){const l=d.projects.filter(p=>f=="전체"||p.status==f);
+$("proj").innerHTML=l.map(p=>`<div class="card"><div class="row"><b>${p.emoji} ${p.liveUrl&&/^https?:/.test(p.liveUrl)?`<a href="${p.liveUrl}" target="_blank" rel="noopener">${p.name}</a>`:p.name}</b><span class="tag" style="background:${col[p.status]||"var(--r)"}">${p.status}</span></div><div class="note">${p.endDate} 기준</div><div class="bar"><i style="width:${p.progress}%"></i></div></div>`).join("")}
+$("tabs").innerHTML=["전체","진행중","완성","보류"].map(x=>`<button class="${x==f?"on":""}">${x}</button>`).join("");
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{f=b.textContent;document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x==b));proj()});
+stats();todo();proj()})
+</script></body></html>
