@@ -2,10 +2,10 @@
  "todo": [
   {
    "id": "t1",
-   "title": "네이버 글에 사진 5장 넣기",
-   "note": "드라이브에서 받아 [이미지N] 자리에 삽입, 3번은 대표이미지",
-   "link": "https://drive.google.com/drive/folders/1iUsFlGSXNGr-Kfz-5puBknVVgC2JfH1q",
-   "linkLabel": "사진 폴더"
+   "title": "저장공간 글 이미지 넣기",
+   "note": "두 번째 글(비공개) — 캡처 2장+사진 3장을 마커 자리에 삽입",
+   "link": "",
+   "linkLabel": ""
   },
   {
    "id": "t2",

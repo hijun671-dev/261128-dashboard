@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28 19:25 KST",
+ "updated": "2026-11-28 23:09 KST",
  "todo": [
   {
    "id": "t1",
-   "title": "네이버 글에 사진 5장 넣기",
-   "note": "드라이브에서 받아 [이미지N] 자리에 삽입, 3번은 대표이미지",
-   "link": "https://drive.google.com/drive/folders/1iUsFlGSXNGr-Kfz-5puBknVVgC2JfH1q",
-   "linkLabel": "사진 폴더"
+   "title": "저장공간 글 이미지 넣기",
+   "note": "두 번째 글(비공개) — 캡처 2장+사진 3장을 마커 자리에 삽입",
+   "link": "",
+   "linkLabel": ""
   },
   {
    "id": "t2",
@@ -120,7 +120,7 @@
    "emoji": "💰",
    "status": "진행중",
    "progress": 97,
-   "endDate": "2026-11-27",
+   "endDate": "2026-11-28",
    "liveUrl": "https://cones.info"
   },
   {
@@ -147,7 +147,7 @@
    "emoji": "🧵",
    "status": "완성",
    "progress": 100,
-   "endDate": "2026-11-23",
+   "endDate": "2026-11-28",
    "liveUrl": "https://newspic-4cut.pages.dev"
   },
   {
@@ -218,8 +218,8 @@
    "name": "생활·행정",
    "emoji": "🏛️",
    "status": "완성",
-   "progress": 80,
-   "endDate": "2026-11-16",
+   "progress": 67,
+   "endDate": "2026-11-28",
    "liveUrl": ""
   },
   {
@@ -236,8 +236,8 @@
    "name": "외부 AI 서비스 가입",
    "emoji": "🔑",
    "status": "보류",
-   "progress": 50,
-   "endDate": "2026-11-26",
+   "progress": 33,
+   "endDate": "2026-11-28",
    "liveUrl": ""
   }
  ]
