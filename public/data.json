@@ -1,13 +1,6 @@
 {
- "updated": "2026-11-29 12:09 KST",
+ "updated": "2026-11-29 18:15 KST",
  "todo": [
-  {
-   "id": "t1",
-   "title": "저장공간 글 이미지 넣기",
-   "note": "두 번째 글(비공개) — 캡처 2장+사진 3장을 마커 자리에 삽입",
-   "link": "",
-   "linkLabel": ""
-  },
   {
    "id": "t2",
    "title": "오늘의 블로그 글 초안 확인",
@@ -66,193 +59,94 @@
  ],
  "projects": [
   {
-   "id": "p-system",
-   "name": "시스템·정기 운영",
-   "emoji": "🤖",
-   "status": "진행중",
-   "progress": 100,
-   "endDate": "2026-11-28",
-   "liveUrl": ""
-  },
-  {
-   "id": "p-account",
-   "name": "계정·로그인·보안",
-   "emoji": "🔐",
-   "status": "진행중",
-   "progress": 50,
-   "endDate": "2026-11-28",
-   "liveUrl": ""
-  },
-  {
-   "id": "p-github",
-   "name": "GitHub·저장소 운영",
-   "emoji": "🐙",
-   "status": "진행중",
-   "progress": 100,
-   "endDate": "2026-11-28",
-   "liveUrl": "https://github.com/hijun67"
-  },
-  {
-   "id": "p-research",
-   "name": "조사·리서치",
-   "emoji": "🔎",
+   "id": "blog-base",
+   "name": "수익화 블로그·계정 기반 세팅",
+   "emoji": "🌱",
    "status": "완성",
    "progress": 100,
-   "endDate": "2026-11-26",
-   "liveUrl": ""
+   "endDate": "2026-11-27",
+   "liveUrl": "https://www.cones.asia"
   },
   {
-   "id": "p-content",
-   "name": "이미지·콘텐츠 제작",
-   "emoji": "🖼️",
+   "id": "naver-blog-revival",
+   "name": "네이버 블로그 회복",
+   "emoji": "🌱",
+   "status": "진행중",
+   "progress": 40,
+   "endDate": "2026-11-29",
+   "liveUrl": "https://blog.naver.com/darklife-"
+  },
+  {
+   "id": "webapps",
+   "name": "웹앱 4개 제작",
+   "emoji": "🧰",
    "status": "완성",
    "progress": 100,
    "endDate": "2026-11-27",
    "liveUrl": ""
   },
   {
-   "id": "p-4cut",
-   "name": "4컷 생성기",
-   "emoji": "🎨",
-   "status": "완성",
-   "progress": 100,
-   "endDate": "2026-11-16",
-   "liveUrl": "https://peppy-semifreddo-10654f.netlify.app"
-  },
-  {
-   "id": "p-newssearch",
-   "name": "뉴스 검색 PWA",
-   "emoji": "📰",
-   "status": "완성",
-   "progress": 50,
-   "endDate": "2026-11-20",
-   "liveUrl": "https://news-search-hanee.netlify.app"
-  },
-  {
-   "id": "p-moneycube",
-   "name": "머니큐브 (cones.info)",
-   "emoji": "💰",
-   "status": "진행중",
-   "progress": 97,
-   "endDate": "2026-11-28",
-   "liveUrl": "https://cones.info"
-  },
-  {
-   "id": "p-conesasia",
-   "name": "cones.asia 개발일지",
-   "emoji": "✍️",
-   "status": "완성",
-   "progress": 100,
-   "endDate": "2026-11-22",
-   "liveUrl": "https://cones.asia"
-  },
-  {
-   "id": "p-newspic",
-   "name": "이슈픽 (newspic-hub)",
-   "emoji": "🗞️",
-   "status": "완성",
-   "progress": 100,
-   "endDate": "2026-11-23",
-   "liveUrl": "https://newspic-hub.pages.dev"
-  },
-  {
-   "id": "p-newspic4cut",
-   "name": "뉴스픽 4컷 업로더",
-   "emoji": "🧵",
-   "status": "완성",
-   "progress": 100,
-   "endDate": "2026-11-28",
-   "liveUrl": "https://newspic-4cut.pages.dev"
-  },
-  {
-   "id": "p-newspic-studio",
-   "name": "뉴스픽 스튜디오",
-   "emoji": "🎬",
+   "id": "hotdeal",
+   "name": "핫딜픽 (제휴 핫딜 사이트)",
+   "emoji": "🔥",
    "status": "보류",
-   "progress": 0,
-   "endDate": "2026-11-24",
-   "liveUrl": "https://newspic-studio.pages.dev"
+   "progress": 85,
+   "endDate": "2026-11-27",
+   "liveUrl": "https://files.instinct.com/86sitovulnrs"
   },
   {
-   "id": "p-global-brief",
-   "name": "Global Brief",
-   "emoji": "🌍",
-   "status": "완성",
-   "progress": 100,
-   "endDate": "2026-11-23",
-   "liveUrl": "https://global-brief.pages.dev"
-  },
-  {
-   "id": "p-event-pick",
-   "name": "이벤트픽",
-   "emoji": "🎁",
-   "status": "완성",
-   "progress": 100,
-   "endDate": "2026-11-26",
-   "liveUrl": "https://event-pick.pages.dev"
-  },
-  {
-   "id": "p-acs",
-   "name": "Agent Collab Studio (acs)",
-   "emoji": "🧩",
+   "id": "content-routine",
+   "name": "콘텐츠 제작 일일 루틴",
+   "emoji": "🗞️",
    "status": "진행중",
-   "progress": 100,
-   "endDate": "2026-11-28",
-   "liveUrl": "https://agent-collab-studio.pages.dev"
-  },
-  {
-   "id": "p-sns",
-   "name": "SNS 오토파일럿",
-   "emoji": "🚀",
-   "status": "진행중",
-   "progress": 100,
-   "endDate": "2026-11-28",
-   "liveUrl": "https://sns-autopilot-bin.pages.dev"
-  },
-  {
-   "id": "p-brand",
-   "name": "브랜드 로고·파비콘 키트",
-   "emoji": "✨",
-   "status": "완성",
-   "progress": 100,
-   "endDate": "2026-11-28",
+   "progress": 40,
+   "endDate": "2026-11-29",
    "liveUrl": ""
   },
   {
-   "id": "p-blog",
-   "name": "네이버 블로그·SEO",
-   "emoji": "📝",
+   "id": "sns-autopost",
+   "name": "SNS 자동포스팅 앱",
+   "emoji": "📣",
    "status": "진행중",
    "progress": 80,
-   "endDate": "2026-11-16",
-   "liveUrl": ""
+   "endDate": "2026-11-29",
+   "liveUrl": "https://sns-autopost.hijun67.workers.dev"
   },
   {
-   "id": "p-life",
-   "name": "생활·행정",
-   "emoji": "🏛️",
-   "status": "완성",
-   "progress": 67,
+   "id": "work-journal",
+   "name": "작업 일지 웹앱",
+   "emoji": "📒",
+   "status": "진행중",
+   "progress": 70,
    "endDate": "2026-11-28",
-   "liveUrl": ""
+   "liveUrl": "https://work-journal.hijun67.workers.dev"
   },
   {
-   "id": "p-docs",
-   "name": "문서·데이터 정리",
+   "id": "dashboard",
+   "name": "할 일 대시보드",
    "emoji": "📊",
    "status": "진행중",
-   "progress": 100,
+   "progress": 70,
    "endDate": "2026-11-28",
-   "liveUrl": ""
+   "liveUrl": "https://hanil-dashboard-8ot.pages.dev/"
   },
   {
-   "id": "p-signups",
-   "name": "외부 AI 서비스 가입",
-   "emoji": "🔑",
-   "status": "보류",
-   "progress": 33,
-   "endDate": "2026-11-28",
-   "liveUrl": ""
+   "id": "video-studio",
+   "name": "AI 영상 스튜디오",
+   "emoji": "🎬",
+   "status": "진행중",
+   "progress": 30,
+   "endDate": "2026-11-29",
+   "liveUrl": "https://free-ai-video.pages.dev/"
+  },
+  {
+   "id": "youtube-channel",
+   "name": "유튜브 채널 정비 (우마서먼)",
+   "emoji": "📺",
+   "status": "진행중",
+   "progress": 20,
+   "endDate": "2026-11-29",
+   "liveUrl": "https://www.youtube.com/@hijun67"
   }
  ]
 }
