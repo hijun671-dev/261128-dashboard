@@ -4,7 +4,7 @@ Inputs: src/tasks.json (user's open todos, curated), src/auto.json (automations)
         projects from the public, already-filtered worklog JSON."""
 import json, urllib.request, datetime, re, sys, os
 ROOT=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-URLS=["https://cones-worklog.pages.dev/data/worklog.json","https://work-journal.hijun67.workers.dev/data/worklog.json"]
+URLS=["https://work-journal.hijun67.workers.dev/data/worklog.json","https://cones-worklog.pages.dev/data/worklog.json"]
 BAD=re.compile(r"(token|password|비밀번호|토큰|api[_ -]?key|secret|sk-|ghp_|@gmail|@naver)",re.I)
 def get():
     for u in URLS:
