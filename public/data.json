@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30 23:29 KST",
+ "updated": "2026-12-01 07:20 KST",
  "todo": [
   {
    "id": "t1",
    "title": "SNS 앱 준비",
-   "note": "인스타 연동 진행 중 · 주제 키워드 정하기",
+   "note": "인스타 연동 재시도 중 · 주제 키워드 정하기",
    "link": "",
    "linkLabel": ""
   },
@@ -12,6 +12,13 @@
    "id": "t2",
    "title": "네이버 블로그 노출 회복",
    "note": "검색 노출 추적 중 · 홈판 노출용 글쓰기 계속",
+   "link": "",
+   "linkLabel": ""
+  },
+  {
+   "id": "t3",
+   "title": "오늘의 핫딜 틱톡 시리즈",
+   "note": "매일 1편 제작 · 성과 추적 중",
    "link": "",
    "linkLabel": ""
   }
@@ -91,7 +98,7 @@
    "emoji": "🗞️",
    "status": "진행중",
    "progress": 40,
-   "endDate": "2026-11-30",
+   "endDate": "2026-12-01",
    "liveUrl": ""
   },
   {
@@ -100,7 +107,7 @@
    "emoji": "📣",
    "status": "진행중",
    "progress": 80,
-   "endDate": "2026-11-30",
+   "endDate": "2026-12-01",
    "liveUrl": "https://sns-autopost.hijun67.workers.dev"
   },
   {
